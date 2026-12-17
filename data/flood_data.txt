@@ -1,0 +1,7 @@
+Z1|Dadu|Indus|2020-07-25|7|85|30
+Z3|Charsadda|Kabul|2021-08-18|10|140|65
+Z2|Rajanpur|Indus|2021-09-13|5|70|10
+Z3|Charsadda|Kabul|2022-08-11|9|120|50
+Z4|Swat|Swat|2023-07-02|6|60|12
+Z1|Dadu|Indus|2023-08-17|8|105|22
+Z6|Rawalpidi|Jehlum|2024-05-08|8|10|9
